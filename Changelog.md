@@ -1,0 +1,33 @@
+**Version 0.4.1 &mdash; April 26, 2014**
+
+* Adds open graph compatibility
+* Improvements to social sharing buttons
+* Minor styling tweaks to follow buttons
+
+**Version 0.4.0 &mdash; April 25, 2014**
+
+* Added follow buttons
+* Added social sharing buttons 
+* Now displays star for featured posts
+* Minor tweaks to tag styling
+* Shortened dates slightly
+* Changes in file structure
+
+**Version 0.3.0 &mdash; April 24, 2014**
+
+* Added support for tags and tag pages
+* Minor tweaks to be fully compliant with Ghost 0.4.2
+* Squished bug with Disqus integration
+
+**Version 0.2.1 &mdash; April 4, 2014**
+
+* Squished bug preventing bold text from rendering on older browsers
+
+**Version 0.2.0 &mdash; March 17, 2014**
+
+* Added post dates to the index page
+* Squished bugs to improve compatibility with  older browsers
+
+**Version 0.1.0**
+
+* Initial release  
