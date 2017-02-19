@@ -42,6 +42,6 @@
 * Added post dates to the index page
 * Squished bugs to improve compatibility with  older browsers
 
-**Version 0.1.0**
+**Version 0.1.0 &mdash; February 28, 2014**
 
 * Initial release  
