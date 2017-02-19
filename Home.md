@@ -1,5 +1,17 @@
 # Changelog
 
+**Version 0.5.1 &mdash; February 18, 2017**
+
+* Confirmed compatibility with Ghost v0.11.4
+* Uses navigation settings from dashboard
+* Upgraded Font Awesome version to 4.7
+* Explicitly sets background color to white
+
+**Version 0.5.0 — March 5, 2015**
+
+* Restructured file repository for easier updates (BREAKING CHANGE)
+* Added code highlighting with highlight.js
+
 **Version 0.4.1 &mdash; April 26, 2014**
 
 * Adds open graph compatibility
