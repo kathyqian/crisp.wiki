@@ -1,5 +1,11 @@
 # Changelog
 
+**Version 1.0.0 &mdash; September 7, 2018**
+
+* Updated for compatibility with Ghost v2+
+* Uses social media settings from dashboard
+* Upgraded to Disqus universal embed code
+
 **Version 0.5.1 &mdash; February 18, 2017**
 
 * Confirmed compatibility with Ghost v0.11.4
